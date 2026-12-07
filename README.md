@@ -6,7 +6,7 @@ A personal virtual lab where I practice IT security from the ground up, with a *
 
 ## Lab environment
 
-| | |
+| Component | Details |
 |---|---|
 | **Host** | Windows laptop, 32 GB RAM |
 | **Hypervisor** | Oracle VirtualBox 7.2 |
