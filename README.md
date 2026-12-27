@@ -11,14 +11,14 @@ A personal virtual lab where I practice IT security from the ground up, with a *
 | **Host** | Windows laptop, 32 GB RAM |
 | **Hypervisor** | Oracle VirtualBox 7.2 |
 | **Storage** | External hard drive for the Kali, Ubuntu and Metasploitable VMs |
-| **Planned network** | VirtualBox NAT Network "LabNet", `10.10.10.0/24`, static IPs (domain controller and client connected; Ubuntu and Kali join in Phase 1) |
+| **Network** | VirtualBox NAT Network "LabNet", `10.10.10.0/24`, static IPs (domain controller and client connected; Ubuntu and Kali join in Phase 1) |
 
 | Virtual machine | Role | Status |
 |---|---|---|
 | Kali Linux | Attacker machine (scanning, brute force) | Ready |
 | Ubuntu | Target to harden and monitor | Ready |
 | Metasploitable | Intentionally vulnerable target | Isolated (internal network only) |
-| Windows Server 2025 (evaluation) | Domain controller (Active Directory) | Planned |
+| Windows Server 2025 (evaluation) | Domain controller (Active Directory) | Ready |
 | Windows 11 Enterprise (evaluation) | Domain-joined client | Ready |
 | Wazuh server | SIEM | Planned |
 
