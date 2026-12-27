@@ -10,7 +10,7 @@ A personal virtual lab where I practice IT security from the ground up, with a *
 |---|---|
 | **Host** | Windows laptop, 32 GB RAM |
 | **Hypervisor** | Oracle VirtualBox 7.2 |
-| **Storage** | External SSD dedicated to the lab |
+| **Storage** | External hard drive for the Kali, Ubuntu and Metasploitable VMs |
 | **Planned network** | VirtualBox NAT Network "LabNet", `10.10.10.0/24`, static IPs |
 
 | Virtual machine | Role | Status |
@@ -39,7 +39,7 @@ Active Directory administration (users, groups, permissions, GPO) is covered in 
 
 ## Phase 0: Lab setup
 
-- Moved all virtual machines to a dedicated external SSD, keeping the laptop drive free.
+- Moved the Kali, Ubuntu and Metasploitable virtual machines to an external hard drive to free up space on the laptop.
 - Isolated Metasploitable on an internal network: a vulnerable machine must never be reachable from the home network or the internet.
 - Updated Ubuntu and Kali, and took baseline snapshots after the updates.
 - Tested snapshot restore on Ubuntu before relying on it.
